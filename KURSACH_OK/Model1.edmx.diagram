@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="2c627ad5dbe941509d3f3429b266c8df" Name="Diagram1">
+        <EntityTypeShape EntityType="kursachokModel.sysdiagram" Width="1.5" PointX="7.75" PointY="4.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="kursachokModel.Заказ" Width="1.5" PointX="5.25" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="kursachokModel.Категория" Width="1.5" PointX="3" PointY="9.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="kursachokModel.Мастер" Width="1.5" PointX="3" PointY="5.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="kursachokModel.Пользователь" Width="1.5" PointX="3" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="kursachokModel.Права_доступа" Width="1.5" PointX="0.75" PointY="1.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="kursachokModel.Роль" Width="1.5" PointX="0.75" PointY="5.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="kursachokModel.Состав_заказа" Width="1.5" PointX="7.5" PointY="1.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="kursachokModel.Статус" Width="1.5" PointX="5.25" PointY="4.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="kursachokModel.Услуги" Width="1.5" PointX="5.25" PointY="9" IsExpanded="true" />
+        <AssociationConnector Association="kursachokModel.FK_Заказ_Мастер" ManuallyRouted="false" />
+        <AssociationConnector Association="kursachokModel.FK_Заказ_Пользователь" ManuallyRouted="false" />
+        <AssociationConnector Association="kursachokModel.FK_Состав_заказа_Заказ" ManuallyRouted="false" />
+        <AssociationConnector Association="kursachokModel.FK_Услуги_Категория" ManuallyRouted="false" />
+        <AssociationConnector Association="kursachokModel.FK_Пользователь_Права_доступа" ManuallyRouted="false" />
+        <AssociationConnector Association="kursachokModel.FK_Пользователь_Роль" ManuallyRouted="false" />
+        <AssociationConnector Association="kursachokModel.FK_Состав_заказа_Статус" ManuallyRouted="false" />
+        <AssociationConnector Association="kursachokModel.FK_Состав_заказа_Услуги" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
